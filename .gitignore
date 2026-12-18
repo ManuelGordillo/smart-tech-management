@@ -1,0 +1,37 @@
+# Java y Gradle
+.gradle/
+build/
+target/
+out/
+*.class
+
+# Angular y Node.js
+node_modules/
+dist/
+.angular/
+coverage/
+
+# IDEs
+.idea/
+.vscode/
+nbproject/private/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+*.jks
+*.p12
+*.keystore
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de Office
+~$*
