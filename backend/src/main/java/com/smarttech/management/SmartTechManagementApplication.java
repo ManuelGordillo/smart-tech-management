@@ -1,4 +1,4 @@
-package com.smart_tech.management;
+package com.smarttech.management;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

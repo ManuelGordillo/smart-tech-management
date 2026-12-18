@@ -1,4 +1,4 @@
-package com.smart_tech.management;
+package com.smarttech.management;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
